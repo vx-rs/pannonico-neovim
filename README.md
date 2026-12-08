@@ -238,3 +238,12 @@ Wasmtime is not bundled or republished. Pannonico selects official Wasmtime
 Report plugin issues at <https://github.com/vx-rs/pannonico-neovim/issues>.
 Report suspected vulnerabilities privately at
 <https://github.com/vx-rs/pannonico/security/advisories/new>.
+
+## License
+
+New releases use Sustainable Commercial License 1.0. You may use Free features for commercial
+work if your business or freelance practice had less than USD 10,000 in total
+turnover in its last completed financial year. At USD 10,000 or more, or to use
+any Pro feature, you need a paid Pro license. You can also buy Pro to support
+the project. Previously published betas keep the terms supplied with them.
+Read [Sustainable Commercial License 1.0](https://github.com/vx-rs/pannonico-neovim/blob/master/LICENSE).
