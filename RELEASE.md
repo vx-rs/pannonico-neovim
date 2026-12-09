@@ -2,6 +2,10 @@
 
 ## Release history
 
+### Unreleased
+
+- Include Sustainable Commercial License 1.0 in the Neovim distribution.
+
 ### 0.8.0
 
 - Select Pannonico LSP 0.8.0 and Wasmtime 51.0.0.
